@@ -10,13 +10,23 @@
 			<label depth="3" name="windowName" pos="42,-6" width="180" height="32" text="INVENTORY" text_key="xuiInventory" font_size="32" />
 
 			<rect pos="320,0" width="300" controller="ContainerStandardControls" move_start_bottom_left="true">
+				
 				<button depth="3" name="btnClearInventory" sprite="ui_game_symbol_trash" tooltip_key="lblClearInventory" pos="-45, -22" style="icon32px, press, hover" pivot="center" sound="[paging_click]" visible="{creativewindowopen}" defaultcolor="[iconColor]" hovercolor="[hoverColor]" selectedcolor="[selectedColor]" />
-				<button depth="3" name="btnToggleLockMode" sprite="ui_game_symbol_lock" tooltip_key="xuiStashLockModeToggle" pos="0, -22" style="icon32px, press, hover" pivot="center" sound="[paging_click]" selected="{userlockmode}" />
+				<iconbutton depth="3" name="btnToggleLockMode" sprite="ui_game_symbol_lock" tooltip_key="xuiStashLockModeToggle" pos="0, -22" width="30" height="30" selectable="true" selected_blink="true" enabled="{% !filtering_active }" disabled_tooltip_key="xuiCanNotBeUsedWhileFiltering" />				
 				<button depth="3" name="btnSort" sprite="ui_game_symbol_sort" tooltip_key="lblSortContainer" pos="60, -22" style="icon32px, press, hover" pivot="center" sound="[paging_click]" />
+				
 				<rect pos="0, 0" visible="{lootingorvehiclestorage}">
 					<button depth="3" name="btnMoveFillAndSmart" sprite="ui_game_symbol_store_similar_down" tooltip_key="lblStashFillAndSmart" pos="100, -22" style="icon32px, press, hover" pivot="center" sound="[paging_click]" />
 					<button depth="3" name="btnMoveAll" sprite="ui_game_symbol_store_all_down" tooltip_key="lblStashAll" pos="140, -22" style="icon32px, press, hover" pivot="center" sound="[paging_click]" />
 				</rect>
+
+				<rect name="filters" pos="2,0" width="600">				
+					<iconbutton name="btnFilterText" sprite="ui_game_symbol_search" pos="115,${ -Round(parentinnerheight/2,0) }" width="30" height="30" selectable="true" tooltip_key="xuiInventoryFilterByText" />
+					
+					<rect name="textSearchArea" pos="135,-5" width="250" height="30" visible="{% filter_text_selected }" >
+						<textfield depth="5" width="${parentinnerwidth}" height="${parentinnerheight}" name="txtFilterText" focus_on_open="false" search_field="false" close_group_on_tab="true" clear_button="true" />
+					</rect>
+				</rect>				
 			</rect>
 
 			<label depth="2" pos="672,-8" width="80" height="28" text="{currencyamount}" justify="right" />

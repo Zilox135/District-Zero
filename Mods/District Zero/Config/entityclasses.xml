@@ -38,9 +38,12 @@
 <set xpath="//entity_class[@name='sc_General']/property[@name='LootList']/@value">airDropDZ</set>
 
 <!-- ADD A BLUE GLOW TO ZOMBIES -->
-<append xpath="//entity_class[starts-with(@name,'zombie')]">
-	<property name="TintColor" value="0,150,255" />
-	<property name="TintShaderProperties" value="_EmissiveColor" />
+<append xpath="//entity_class[starts-with(@name,'zombie') 
+				and not(contains(@name,'Template')) 
+				and not(contains(@name,'Radiated')) 
+				and not(contains(@name,'Infernal')) 
+				and not(contains(@name,'Charged'))]">
+	<property name="MatColor" value="charged"/><!-- this makes them blue -->
 </append>
 
 <!-- ADD EXTRA HP TO ZOMBIES BASED ON DIFFICULTIES -->
@@ -92,7 +95,7 @@
 <!-- CHANGE TRADER MODELS -->
 
 <!-- *** Trader Luna (replaces Rekt) *** -->
-<set xpath="//entity_class[@name='npcTraderRekt']/property[@name='Mesh']/@value">#@modfolder:Resources/Entities.unity3d?TraderRobot04</set>
+<set xpath="//entity_class[@name='npcTraderRekt']/property[@name='Mesh']/@value">#@modfolder:Resources/Entities.unity3d?TraderRobot04.prefab</set>
 <set xpath="//entity_class[@name='npcTraderRekt']/property[@name='DanceType']/@value">2</set>
 
 <append xpath="//entity_class[@name='npcTraderRekt']">
@@ -104,7 +107,7 @@
 </append>
 
 <!-- *** Trader Jen *** -->
-<set xpath="//entity_class[@name='npcTraderJen']/property[@name='Mesh']/@value">#@modfolder:Resources/Entities.unity3d?TraderRobot01</set>
+<set xpath="//entity_class[@name='npcTraderJen']/property[@name='Mesh']/@value">#@modfolder:Resources/Entities.unity3d?TraderRobot01.prefab</set>
 <csv xpath="//entity_class[@name='npcTraderJen']/property[@name='Tags']/@value" delim="," op="add">traderJen</csv>
 
 <append xpath="//entity_class[@name='npcTraderJen']">
@@ -116,7 +119,7 @@
 
 
 <!-- *** Trader Bob *** -->
-<set xpath="//entity_class[@name='npcTraderBob']/property[@name='Mesh']/@value">#@modfolder:Resources/Entities.unity3d?TraderRobot03</set>
+<set xpath="//entity_class[@name='npcTraderBob']/property[@name='Mesh']/@value">#@modfolder:Resources/Entities.unity3d?TraderRobot03.prefab</set>
 
 <append xpath="//entity_class[@name='npcTraderBob']">
 	<property name="AvatarController" value="AvatarZombieController" />	
@@ -126,7 +129,7 @@
 </append>
 
 <!-- *** Trader Hugh *** -->
-<set xpath="//entity_class[@name='npcTraderHugh']/property[@name='Mesh']/@value">#@modfolder:Resources/Entities.unity3d?TraderRobot05</set>
+<set xpath="//entity_class[@name='npcTraderHugh']/property[@name='Mesh']/@value">#@modfolder:Resources/Entities.unity3d?TraderRobot05.prefab</set>
 
 <append xpath="//entity_class[@name='npcTraderHugh']">
 	<property name="AvatarController" value="AvatarZombieController" />	
@@ -137,7 +140,7 @@
 </append>
 
 <!-- *** Trader Joel *** -->
-<set xpath="//entity_class[@name='npcTraderJoel']/property[@name='Mesh']/@value">#@modfolder:Resources/Entities.unity3d?TraderRobot02</set>
+<set xpath="//entity_class[@name='npcTraderJoel']/property[@name='Mesh']/@value">#@modfolder:Resources/Entities.unity3d?TraderRobot02.prefab</set>
 <csv xpath="//entity_class[@name='npcTraderJoel']/property[@name='Tags']/@value" delim="," op="add">traderJoel</csv>
 
 <append xpath="//entity_class[@name='npcTraderJoel']">
@@ -225,6 +228,7 @@
 	<property name="Class" value="EntityRobot, DZCore" />
 	<property name="PhysicsBody" value="MixamoStandardHumanoid" />
 	<property name="CrouchType" value="0" /> <!-- Disable automatic crouching for robots -->
+	<property name="Censor" value="0"/>	
 
 	<property name="ParticleOnDeath" value="impact_metal_on_metal" />
 	<property name="SurfaceCategory" value="metal" /> <!-- determines the particle effect played on hit -->
@@ -375,6 +379,7 @@
 <entity_class name="mechTemplateHostile" extends="animalTemplateHostile">
 	<property name="EntityFlags" value="animal" />
 	<property name="CrouchType" value="0" /> <!-- Disable automatic crouching for mechs -->
+	<property name="Censor" value="0"/>	
 
 	<property name="SurfaceCategory" value="metal" />
 	<property name="ParticleOnDeath" value="impact_metal_on_metal" />	
@@ -437,6 +442,7 @@
 <!-- DRONE TEMPLATE -->
 <entity_class name="droneTemplateHostile" extends="animalTemplateHostile">
 	<property name="EntityFlags" value="animal" />
+	<property name="Censor" value="0"/>	
 	
 	<property name="SurfaceCategory" value="metal" />
 	<property name="ParticleOnDeath" value="impact_metal_on_metal" />
@@ -506,8 +512,8 @@
 
 <!-- ANDROIDS -->
 <entity_class name="robotAndroidPrime" extends="robotTemplateHostile"> <!-- Prime -->
-	<property name="Tags" value="entity,zombie,walker,robot,androidPrime" />
-	<property name="Mesh" value="#@modfolder:Resources/Entities.unity3d?AndroidRobot01" />
+	<property name="Tags" value="entity,zombie,walker,allbiome,robot,androidPrime" />
+	<property name="Mesh" value="#@modfolder:Resources/Entities.unity3d?AndroidRobot01.prefab" />
 	<property name="PhysicsBody" value="MixamoStandardHumanoid" />
 	<property name="Mass" value="200" />
 	<property name="ModelType" value="Standard" />
@@ -535,8 +541,8 @@
 </entity_class>
 
 <entity_class name="robotAndroidBolt" extends="robotTemplateHostile"> <!-- Bolt -->
-	<property name="Tags" value="entity,zombie,walker,robot" />
-	<property name="Mesh" value="#@modfolder:Resources/Entities.unity3d?AndroidRobot02" />
+	<property name="Tags" value="entity,zombie,walker,allbiome,robot" />
+	<property name="Mesh" value="#@modfolder:Resources/Entities.unity3d?AndroidRobot02.prefab" />
 	<property name="PhysicsBody" value="MixamoStandardHumanoid" />
 	<property name="Mass" value="200" />
 	<property name="ModelType" value="Standard" />
@@ -564,8 +570,8 @@
 </entity_class>
 
 <entity_class name="robotAndroidAndromeda" extends="robotTemplateHostile"> <!-- Andromeda -->
-	<property name="Tags" value="entity,zombie,walker,robot" />
-	<property name="Mesh" value="#@modfolder:Resources/Entities.unity3d?AndroidRobot03" />
+	<property name="Tags" value="entity,zombie,walker,allbiome,robot" />
+	<property name="Mesh" value="#@modfolder:Resources/Entities.unity3d?AndroidRobot03.prefab" />
 	<property name="PhysicsBody" value="MixamoStandardHumanoid" />
 	<property name="Mass" value="200" />
 	<property name="ModelType" value="Standard" />
@@ -593,8 +599,8 @@
 </entity_class>
 
 <entity_class name="robotAndroidRex" extends="robotTemplateHostile"> <!-- Rex -->
-	<property name="Tags" value="entity,zombie,walker,robot" />
-	<property name="Mesh" value="#@modfolder:Resources/Entities.unity3d?AndroidRobot04" />
+	<property name="Tags" value="entity,zombie,walker,allbiome,robot" />
+	<property name="Mesh" value="#@modfolder:Resources/Entities.unity3d?AndroidRobot04.prefab" />
 	<property name="PhysicsBody" value="MixamoStandardHumanoid" />
 	<property name="Mass" value="200" />
 	<property name="ModelType" value="Standard" />
@@ -622,8 +628,8 @@
 </entity_class>
 
 <entity_class name="robotAndroidChronos" extends="robotTemplateHostile"> <!-- Chronos -->
-	<property name="Tags" value="entity,zombie,walker,robot" />
-	<property name="Mesh" value="#@modfolder:Resources/Entities.unity3d?AndroidRobot05" />
+	<property name="Tags" value="entity,zombie,walker,allbiome,robot" />
+	<property name="Mesh" value="#@modfolder:Resources/Entities.unity3d?AndroidRobot05.prefab" />
 	<property name="PhysicsBody" value="MixamoStandardHumanoid" />
 	<property name="Mass" value="200" />
 	<property name="ModelType" value="Standard" />
@@ -651,8 +657,8 @@
 </entity_class>
 
 <entity_class name="robotAndroidAxl" extends="robotTemplateHostile"> <!-- A.X.L -->
-	<property name="Tags" value="entity,zombie,walker,robot" />
-	<property name="Mesh" value="#@modfolder:Resources/Entities.unity3d?AndroidRobot06" />
+	<property name="Tags" value="entity,zombie,walker,allbiome,robot" />
+	<property name="Mesh" value="#@modfolder:Resources/Entities.unity3d?AndroidRobot06.prefab" />
 	<property name="PhysicsBody" value="MixamoStandardHumanoid" />
 	<property name="Mass" value="200" />
 	<property name="ModelType" value="Standard" />
@@ -680,8 +686,8 @@
 </entity_class>
 
 <entity_class name="robotAndroidClank" extends="robotTemplateHostile"> <!-- Clank -->
-	<property name="Tags" value="entity,zombie,walker,robot" />
-	<property name="Mesh" value="#@modfolder:Resources/Entities.unity3d?AndroidRobot07" />
+	<property name="Tags" value="entity,zombie,walker,allbiome,robot" />
+	<property name="Mesh" value="#@modfolder:Resources/Entities.unity3d?AndroidRobot07.prefab" />
 	<property name="PhysicsBody" value="MixamoStandardHumanoid" />
 	<property name="Mass" value="200" />
 	<property name="ModelType" value="Standard" />
@@ -709,8 +715,8 @@
 </entity_class>
 
 <entity_class name="robotAndroidRalph" extends="robotTemplateHostile"> <!-- R.A.L.P.H -->
-	<property name="Tags" value="entity,zombie,walker,robot" />
-	<property name="Mesh" value="#@modfolder:Resources/Entities.unity3d?AndroidRobot08" />
+	<property name="Tags" value="entity,zombie,walker,allbiome,robot" />
+	<property name="Mesh" value="#@modfolder:Resources/Entities.unity3d?AndroidRobot08.prefab" />
 	<property name="PhysicsBody" value="MixamoStandardHumanoid" />
 	<property name="Mass" value="200" />
 	<property name="ModelType" value="Standard" />
@@ -738,8 +744,8 @@
 </entity_class>
 
 <entity_class name="robotAndroidEva" extends="robotTemplateHostile"> <!-- Eva -->
-	<property name="Tags" value="entity,zombie,walker,robot" />
-	<property name="Mesh" value="#@modfolder:Resources/Entities.unity3d?AndroidRobot09" />
+	<property name="Tags" value="entity,zombie,walker,allbiome,robot" />
+	<property name="Mesh" value="#@modfolder:Resources/Entities.unity3d?AndroidRobot09.prefab" />
 	<property name="PhysicsBody" value="MixamoStandardHumanoid" />
 	<property name="Mass" value="200" />
 	<property name="ModelType" value="Standard" />
@@ -767,8 +773,8 @@
 </entity_class>
 
 <entity_class name="robotAndroidOrion" extends="robotTemplateHostile"> <!-- Orion -->
-	<property name="Tags" value="entity,zombie,walker,robot" />
-	<property name="Mesh" value="#@modfolder:Resources/Entities.unity3d?AndroidRobot10" />
+	<property name="Tags" value="entity,zombie,walker,allbiome,robot" />
+	<property name="Mesh" value="#@modfolder:Resources/Entities.unity3d?AndroidRobot10.prefab" />
 	<property name="PhysicsBody" value="MixamoStandardHumanoid" />
 	<property name="Mass" value="200" />
 	<property name="ModelType" value="Standard" />
@@ -2001,8 +2007,8 @@
 
 <!-- CYBORGS -->
 <entity_class name="robotCyborgNova" extends="robotTemplateHostile"> <!-- Nova -->
-	<property name="Tags" value="entity,zombie,walker,robot" />
-	<property name="Mesh" value="#@modfolder:Resources/Entities.unity3d?CyborgRobot01" />
+	<property name="Tags" value="entity,zombie,walker,allbiome,robot" />
+	<property name="Mesh" value="#@modfolder:Resources/Entities.unity3d?CyborgRobot01.prefab" />
 	<property name="PhysicsBody" value="MixamoStandardHumanoid" />
 	<property name="ModelType" value="Standard" />
 	<property name="RootMotion" value="true" />
@@ -2029,9 +2035,9 @@
 </entity_class>
 
 <entity_class name="robotCyborgSpark" extends="robotTemplateHostile"> <!-- Spark -->
-	<property name="Tags" value="entity,zombie,crawler,robot" />
+	<property name="Tags" value="entity,zombie,allbiome,crawler,robot" />
 	<property name="Class" value="EntityZombie" />	
-	<property name="Mesh" value="#@modfolder:Resources/Entities.unity3d?CyborgCrawlerRobot01" />	
+	<property name="Mesh" value="#@modfolder:Resources/Entities.unity3d?CyborgCrawlerRobot01.prefab" />	
 	<property name="UserSpawnType" value="Menu" />
 	<property name="PhysicsBody" value="MixamoStandardHumanoid" />	
 	<property name="Mass" value="140" />
@@ -2070,8 +2076,8 @@
 </entity_class>
 
 <entity_class name="robotCyborgTitan" extends="robotTemplateHostile"> <!-- Titan T-800 -->
-	<property name="Tags" value="entity,zombie,walker,robot,cyborgTitan" />
-	<property name="Mesh" value="#@modfolder:Resources/Entities.unity3d?CyborgRobot02" />
+	<property name="Tags" value="entity,zombie,walker,allbiome,robot,cyborgTitan" />
+	<property name="Mesh" value="#@modfolder:Resources/Entities.unity3d?CyborgRobot02.prefab" />
 	<property name="PhysicsBody" value="MixamoStandardHumanoid" />
 	<property name="ModelType" value="Standard" />
 	<property name="RootMotion" value="true" />
@@ -2473,7 +2479,7 @@
 <!-- DRONES -->
 <entity_class name="robotDroneNano" extends="droneTemplateHostile">
 	<property name="Tags" value="entity,animal,zombie,hostile,drone" />
-	<property name="Mesh" value="#@modfolder:Resources/Entities.unity3d?DroneRobotNano" />	
+	<property name="Mesh" value="#@modfolder:Resources/Entities.unity3d?DroneRobotNano.prefab" />	
 	<property name="Class" value="EntityVulture" />
 	<property name="UserSpawnType" value="Menu" />
 	<property name="EntityFlags" value="animal,zombie" />
@@ -2540,7 +2546,7 @@
 
 <entity_class name="robotDronePoliceNano" extends="droneTemplateHostile">
 	<property name="Tags" value="entity,animal,zombie,hostile,drone" />
-	<property name="Mesh" value="#@modfolder:Resources/Entities.unity3d?DronePoliceNano" />	
+	<property name="Mesh" value="#@modfolder:Resources/Entities.unity3d?DronePoliceNano.prefab" />	
 	<property name="Class" value="EntityVulture" />
 	<property name="UserSpawnType" value="Menu" />
 	<property name="EntityFlags" value="animal,zombie" />
@@ -2606,7 +2612,7 @@
 
 <entity_class name="robotDroneRacing" extends="droneTemplateHostile">
 	<property name="Tags" value="entity,animal,zombie,hostile,drone" />
-	<property name="Mesh" value="#@modfolder:Resources/Entities.unity3d?DroneRobot01" />	
+	<property name="Mesh" value="#@modfolder:Resources/Entities.unity3d?DroneRobot01.prefab" />	
 	<property name="Class" value="EntityVulture" />
 	<property name="UserSpawnType" value="Menu" />
 	<property name="EntityFlags" value="animal,zombie" />
@@ -2670,7 +2676,7 @@
 
 <entity_class name="robotDronePolice" extends="droneTemplateHostile">
 	<property name="Tags" value="entity,animal,zombie,hostile,drone" />
-	<property name="Mesh" value="#@modfolder:Resources/Entities.unity3d?DroneRobot04" />	
+	<property name="Mesh" value="#@modfolder:Resources/Entities.unity3d?DroneRobot04.prefab" />	
 	<property name="Class" value="EntityVulture" />
 	<property name="UserSpawnType" value="Menu" />
 	<property name="EntityFlags" value="animal,zombie" />
@@ -2734,7 +2740,7 @@
 
 <entity_class name="robotDroneSecurity" extends="droneTemplateHostile">
 	<property name="Tags" value="entity,animal,zombie,hostile,drone" />
-	<property name="Mesh" value="#@modfolder:Resources/Entities.unity3d?DroneRobot02" />	
+	<property name="Mesh" value="#@modfolder:Resources/Entities.unity3d?DroneRobot02.prefab" />	
 	<property name="Class" value="EntityVulture" />
 	<property name="UserSpawnType" value="Menu" />
 	<property name="EntityFlags" value="animal,zombie" />
@@ -2798,7 +2804,7 @@
 
 <entity_class name="robotDroneMothership" extends="droneTemplateHostile">
 	<property name="Tags" value="entity,animal,zombie,hostile,drone" />
-	<property name="Mesh" value="#@modfolder:Resources/Entities.unity3d?DroneRobot03" />	
+	<property name="Mesh" value="#@modfolder:Resources/Entities.unity3d?DroneRobot03.prefab" />	
 	<property name="Class" value="EntityVulture" />
 	<property name="UserSpawnType" value="Menu" />
 	<property name="EntityFlags" value="animal,zombie" />
@@ -2865,7 +2871,7 @@
 	<property name="Tags" value="entity,animal,zombie,robot,robotanimal,robotdog,hostile" />
 	<property name="UserSpawnType" value="Menu" />
 	<property name="EntityFlags" value="animal,zombie" />
-	<property name="Mesh" value="#@modfolder:Resources/Entities.unity3d?AnimalRobotDog" />
+	<property name="Mesh" value="#@modfolder:Resources/Entities.unity3d?AnimalRobotDog.prefab" />
 	<property name="AvatarController" value="AvatarAnimalController" />
 	<property name="ModelType" value="Standard" />
 	<property name="HasRagdoll" value="false" />
@@ -2930,7 +2936,7 @@
 	<property name="Class" value="EntityRanged, DZCore" />
 	<property name="UserSpawnType" value="Menu" />
 	<property name="EntityFlags" value="animal,zombie" />
-	<property name="Mesh" value="#@modfolder:Resources/Entities.unity3d?AnimalCombatRobotDog" />
+	<property name="Mesh" value="#@modfolder:Resources/Entities.unity3d?AnimalCombatRobotDog.prefab" />
 	<property name="AvatarController" value="AvatarAnimalController" />
 	<property name="ModelType" value="Standard" />
 	<property name="HasRagdoll" value="false" />
@@ -3003,7 +3009,7 @@
 <entity_class name="robotAdvancedCombatDog" extends="robotCombatDog">
 	<property name="Tags" value="entity,animal,zombie,robot,rangedrobotdog,robotanimal,hostile" />
 	<property name="UserSpawnType" value="Menu" />
-	<property name="Mesh" value="#@modfolder:Resources/Entities.unity3d?AnimalAdvancedCombatRobotDog" />	
+	<property name="Mesh" value="#@modfolder:Resources/Entities.unity3d?AnimalAdvancedCombatRobotDog.prefab" />	
 	<property name="DeadBodyHitPoints" value="600" />	
 
 	<drop event="Harvest" name="resourceElectricParts" count="0" tool_category="Disassemble" />
@@ -3033,7 +3039,7 @@
 	<property name="Tags" value="entity,animal,zombie,robot,robotanimal,spiderbot,hostile" />	
 	<property name="UserSpawnType" value="Menu" />
 	<property name="EntityFlags" value="animal,zombie" />
-	<property name="Mesh" value="#@modfolder:Resources/Entities.unity3d?AnimalSpiderBot" />
+	<property name="Mesh" value="#@modfolder:Resources/Entities.unity3d?AnimalSpiderBot.prefab" />
 	<property name="AvatarController" value="AvatarAnimalController" />
 	<property name="ModelType" value="Standard" />
 	<property name="HasRagdoll" value="false" />
@@ -3095,7 +3101,7 @@
 	<property name="Tags" value="entity,animal,zombie,robot,robotanimal,spiderbot,hostile" />	
 	<property name="UserSpawnType" value="Menu" />
 	<property name="EntityFlags" value="animal,zombie" />
-	<property name="Mesh" value="#@modfolder:Resources/Entities.unity3d?AnimalSpiderBotNano" />
+	<property name="Mesh" value="#@modfolder:Resources/Entities.unity3d?AnimalSpiderBotNano.prefab" />
 	<property name="AvatarController" value="AvatarAnimalController" />
 	<property name="ModelType" value="Standard" />
 	<property name="HasRagdoll" value="false" />
@@ -3155,7 +3161,7 @@
 	<property name="UserSpawnType" value="Menu" />
 	<property name="Tags" value="entity,animal,robot,droid,hostile" />
 	<property name="Class" value="EntityRanged, DZCore" />	
-	<property name="Mesh" value="#@modfolder:Resources/Entities.unity3d?DroidRobot01" />
+	<property name="Mesh" value="#@modfolder:Resources/Entities.unity3d?DroidRobot01.prefab" />
 	<property name="AvatarController" value="AvatarAnimalController" />
 	<property name="ModelType" value="Standard" />
 	<property name="HasRagdoll" value="false" />
@@ -3220,7 +3226,7 @@
 <entity_class name="robotDroidCombat" extends="mechTemplateHostile">
 	<property name="UserSpawnType" value="Menu" />
 	<property name="Tags" value="entity,animal,robot,droid,hostile" />
-	<property name="Mesh" value="#@modfolder:Resources/Entities.unity3d?DroidRobot02" />
+	<property name="Mesh" value="#@modfolder:Resources/Entities.unity3d?DroidRobot02.prefab" />
 	<property name="AvatarController" value="AvatarAnimalController" />
 	<property name="ModelType" value="Standard" />
 	<property name="HasRagdoll" value="false" />
@@ -3288,7 +3294,7 @@
 	<property name="UserSpawnType" value="Menu" />
 	<property name="Tags" value="entity,animal,robot,droid,hostile" />
 	<property name="Class" value="EntityBomber, DZCore" />	
-	<property name="Mesh" value="#@modfolder:Resources/Entities.unity3d?DroidRobot03" />
+	<property name="Mesh" value="#@modfolder:Resources/Entities.unity3d?DroidRobot03.prefab" />
 	<property name="AvatarController" value="AvatarAnimalController" />
 	<property name="ModelType" value="Standard" />
 	<property name="HasRagdoll" value="false" />
@@ -3345,7 +3351,7 @@
 	<property name="UserSpawnType" value="Menu" />
 	<property name="Tags" value="entity,animal,mech,hostile" />
 	<property name="Class" value="EntityRanged, DZCore" />	
-	<property name="Mesh" value="#@modfolder:Resources/Entities.unity3d?MechRobot01" />
+	<property name="Mesh" value="#@modfolder:Resources/Entities.unity3d?MechRobot01.prefab" />
 	<property name="AvatarController" value="AvatarAnimalController" />
 	<property name="ModelType" value="Standard" />
 	<property name="HasRagdoll" value="false" />
@@ -3413,7 +3419,7 @@
 	<property name="UserSpawnType" value="Menu" />
 	<property name="Tags" value="entity,animal,mech,hostile" />
 	<property name="Class" value="EntityRanged, DZCore" />		
-	<property name="Mesh" value="#@modfolder:Resources/Entities.unity3d?MechRobot02" />
+	<property name="Mesh" value="#@modfolder:Resources/Entities.unity3d?MechRobot02.prefab" />
 	<property name="AvatarController" value="AvatarAnimalController" />
 	<property name="ModelType" value="Standard" />
 	<property name="HasRagdoll" value="false" />
@@ -3496,7 +3502,7 @@
 	<property name="UserSpawnType" value="Menu" />
 	<property name="Tags" value="entity,animal,mech,hostile" />
 	<property name="Class" value="EntityRanged, DZCore" />	
-	<property name="Mesh" value="#@modfolder:Resources/Entities.unity3d?MechRobot04" />
+	<property name="Mesh" value="#@modfolder:Resources/Entities.unity3d?MechRobot04.prefab" />
 	<property name="AvatarController" value="AvatarAnimalController" />
 	<property name="ModelType" value="Standard" />
 	<property name="HasRagdoll" value="false" />
@@ -3563,7 +3569,7 @@
 	<property name="UserSpawnType" value="Menu" />
 	<property name="Tags" value="entity,animal,mech,hostile" />
 	<property name="Class" value="EntityRanged, DZCore" />	
-	<property name="Mesh" value="#@modfolder:Resources/Entities.unity3d?MechRobot03" />
+	<property name="Mesh" value="#@modfolder:Resources/Entities.unity3d?MechRobot03.prefab" />
 	<property name="AvatarController" value="AvatarAnimalController" />
 	<property name="ModelType" value="Standard" />
 	<property name="HasRagdoll" value="false" />

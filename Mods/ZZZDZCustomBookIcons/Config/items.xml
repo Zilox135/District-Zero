@@ -1,0 +1,47 @@
+<ParadoxTheory>
+
+<!-- District Zero Custom Icons -->
+<setattribute xpath="/items/item[@name='armorSkillMagazine']/property[@name='CustomIcon']" name="value">DZbookArmoredUp</setattribute>
+<setattribute xpath="/items/item[@name='bookArtOfMiningLuckyStrike']/property[@name='CustomIcon']" name="value">DZbookArtOfMining</setattribute>
+<setattribute xpath="/items/item[@name='bookAutoWeaponsDamage']/property[@name='CustomIcon']" name="value">DZbookAutoWeaponsDamage</setattribute>
+<setattribute xpath="/items/item[@name='bookBarBrawling1BasicMoves']/property[@name='CustomIcon']" name="value">DZbookBarBrawling1BasicMoves</setattribute>
+<setattribute xpath="/items/item[@name='bookBatterUpBigHits']/property[@name='CustomIcon']" name="value">DZbookBatterUpBigHits</setattribute>
+<setattribute xpath="/items/item[@name='clubsSkillMagazine']/property[@name='CustomIcon']" name="value">DZbookBigHitters</setattribute>
+<setattribute xpath="/items/item[@name='bowsSkillMagazine']/property[@name='CustomIcon']" name="value">DZbookBowHunters</setattribute>
+<setattribute xpath="/items/item[@name='trapsSkillMagazine']/property[@name='CustomIcon']" name="value">DZbookElectricalTraps</setattribute>
+<setattribute xpath="/items/item[@name='bookEnforcerDamage']/property[@name='CustomIcon']" name="value">DZbookEnforcerDamage</setattribute>
+<setattribute xpath="/items/item[@name='explosivesSkillMagazine']/property[@name='CustomIcon']" name="value">DZbookExplosiveMagazine</setattribute>
+<setattribute xpath="/items/item[@name='bookFiremansAlmanacHeat']/property[@name='CustomIcon']" name="value">DZbookFiremansAlmanacHeat</setattribute>
+<setattribute xpath="/items/item[@name='workstationSkillMagazine']/property[@name='CustomIcon']" name="value">DZbookForgeAhead</setattribute>
+<setattribute xpath="/items/item[@name='knucklesSkillMagazine']/property[@name='CustomIcon']" name="value">DZbookFuriousFists</setattribute>
+<setattribute xpath="/items/item[@name='sledgehammersSkillMagazine']/property[@name='CustomIcon']" name="value">DZbookGetHammered</setattribute>
+<setattribute xpath="/items/item[@name='handgunsSkillMagazine']/property[@name='CustomIcon']" name="value">DZbookHandgunMagazine</setattribute>
+<setattribute xpath="/items/item[@name='repairToolsSkillMagazine']/property[@name='CustomIcon']" name="value">DZbookHandyLand</setattribute>
+<setattribute xpath="/items/item[@name='foodSkillMagazine']/property[@name='CustomIcon']" name="value">DZbookHomeCookingWeekly</setattribute>
+<setattribute xpath="/items/item[@name='bookHuntingJournalBears']/property[@name='CustomIcon']" name="value">DZbookHuntingJournalBears</setattribute>
+<setattribute xpath="/items/item[@name='bladesSkillMagazine']/property[@name='CustomIcon']" name="value">DZbookKnifeGuy</setattribute>
+<setattribute xpath="/items/item[@name='adminPerkBook']/property[@name='CustomIcon']" name="value">DZbookLuckyLooterDukes</setattribute>
+<setattribute xpath="/items/item[@name='bookLuckyLooterDukes']/property[@name='CustomIcon']" name="value">DZbookLuckyLooterDukes</setattribute>
+<setattribute xpath="/items/item[@name='medicalSkillMagazine']/property[@name='CustomIcon']" name="value">DZbookMedicalJournal</setattribute>
+<setattribute xpath="/items/item[@name='bookNightStalkerStealthDamage']/property[@name='CustomIcon']" name="value">DZbookNightStalkerStealthDamage</setattribute>
+<setattribute xpath="/items/item[@name='bookPistolPeteTakeAim']/property[@name='CustomIcon']" name="value">DZbookPistolPeteTakeAim</setattribute>
+<setattribute xpath="/items/item[@name='bookRangersArrowRecovery']/property[@name='CustomIcon']" name="value">DZbookRangersArrowRecovery</setattribute>
+<setattribute xpath="/items/item[@name='salvageToolsSkillMagazine']/property[@name='CustomIcon']" name="value">DZbookScrapping4Fun</setattribute>
+<setattribute xpath="/items/item[@name='bookSledgeSagaKnockdown']/property[@name='CustomIcon']" name="value">DZbookSledgeSagaKnockdown</setattribute>
+<setattribute xpath="/items/item[@name='seedSkillMagazine']/property[@name='CustomIcon']" name="value">DZbookSouthernFarming</setattribute>
+<setattribute xpath="/items/item[@name='bookGreatHeistSafes']/property[@name='CustomIcon']" name="value">DZbookGreatHeistSafes</setattribute>
+<setattribute xpath="/items/item[@name='riflesSkillMagazine']/property[@name='CustomIcon']" name="value">DZbookRifleWorld</setattribute>
+<setattribute xpath="/items/item[@name='spearsSkillMagazine']/property[@name='CustomIcon']" name="value">DZbookSharpSticks</setattribute>
+<setattribute xpath="/items/item[@name='bookShotgunMessiahDamage']/property[@name='CustomIcon']" name="value">DZbookShotgunMessiahDamage</setattribute>
+<setattribute xpath="/items/item[@name='shotgunsSkillMagazine']/property[@name='CustomIcon']" name="value">DZbookShotgunWeekly</setattribute>
+<setattribute xpath="/items/item[@name='bookSniperDamage']/property[@name='CustomIcon']" name="value">DZbookSniper</setattribute>
+<setattribute xpath="/items/item[@name='bookSpearHunter1Damage']/property[@name='CustomIcon']" name="value">DZbookSpearHunter</setattribute>
+<setattribute xpath="/items/item[@name='bookTechJunkie1Damage']/property[@name='CustomIcon']" name="value">DZbookTechJunkie1Damage</setattribute>
+<setattribute xpath="/items/item[@name='roboticsSkillMagazine']/property[@name='CustomIcon']" name="value">DZbookTechPlanet</setattribute>
+<setattribute xpath="/items/item[@name='harvestingToolsSkillMagazine']/property[@name='CustomIcon']" name="value">DZbookToolsDigest</setattribute>
+<setattribute xpath="/items/item[@name='bookUrbanCombatLanding']/property[@name='CustomIcon']" name="value">DZbookUrbanCombatLanding</setattribute>
+<setattribute xpath="/items/item[@name='vehiclesSkillMagazine']/property[@name='CustomIcon']" name="value">DZbookVehicleAdventures</setattribute>
+<setattribute xpath="/items/item[@name='bookWasteTreasuresHoney']/property[@name='CustomIcon']" name="value">DZbookWastelandTreasuresHoney</setattribute>
+<setattribute xpath="/items/item[@name='electricianSkillMagazine']/property[@name='CustomIcon']" name="value">DZbookWiring101</setattribute>
+<setattribute xpath="/items/item[@name='machineGunsSkillMagazine']/property[@name='CustomIcon']" name="value">DZbookTacticalWarfare</setattribute> 
+</ParadoxTheory>
