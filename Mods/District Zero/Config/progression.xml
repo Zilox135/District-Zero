@@ -1,10 +1,15 @@
 <Zilox>
 
+<!-- Remove attributes and perks (to be replaced below) -->
 <remove xpath="//attribute[not(@name='attBooks' or (@name='attCrafting'))]"/>
 <remove xpath="//skills/skill"/>
 
+<!-- Remove the hunters journal book and perk -->
 <remove xpath="//book_group[@name='skillHuntingJournal']"/>
 <remove xpath="//book[starts-with(@name,'perkHuntingJournal')]"/>
+
+<!-- Remove the backpack crafting skill since its not used -->
+<remove xpath="//crafting_skill[@name='craftingBackpack']"/>
 
 <set xpath="//attributes/@min_level">0</set>
 <set xpath="//attributes/@max_level">5</set>

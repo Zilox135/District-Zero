@@ -13,6 +13,12 @@
 <!-- REMOVE LEGENDARY PARTS -->
 <remove xpath="//item[@name='resourceLegendaryParts']"/>
 
+<!-- Remove player backpack item group -->
+<remove xpath="//item[@group='groupPlayerBackpacks']"/>
+
+<!-- Remove backpack skill magazines from loot -->
+<remove xpath="//item[@name='backpackSkillMagazine']"/>
+
 <!-- ADJUST THE SIZE OF THE PLAYER DROPPED BACKPACK -->
 <set xpath="/lootcontainers/lootcontainer[@name='playerBackpack']/@size">11,11</set>
 

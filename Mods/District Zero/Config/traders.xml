@@ -3,6 +3,9 @@
 <!-- REMOVE HUNTERS JOUNRAL BOOK SERIES -->
 <remove xpath="//item[starts-with(@name,'bookHuntingJournal')]"/>
 
+<!-- Remove backpack related items -->
+<remove xpath="//item[starts-with(@name,'backpack')]"/>
+
 <!-- REMOVE ATTRIBUTE ARMOR MODS -->
 <remove xpath="//item[@name='modArmorPerception']"/>
 <remove xpath="//item[@name='modArmorStrength']"/>

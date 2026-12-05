@@ -3,12 +3,14 @@
 <!-- Add 'ammo' tag to all vanilla ammo recipes so Ammo Fabricator perk works -->
 <append xpath="//recipe[starts-with(@name, 'ammo')]/@tags">,ammo</append>
 
+<!-- Remove gun parts -->
 <remove xpath="//recipe[starts-with(@name,'gunHandgun') and not (contains(@name,'T0')) and not (contains(@name,'T1'))]"/>
 <remove xpath="//recipe[starts-with(@name,'gunRifle') and not (contains(@name,'T0')) and not (contains(@name,'T1'))]"/>
 <remove xpath="//recipe[starts-with(@name,'gunShotgun') and not (contains(@name,'T0')) and not (contains(@name,'T1'))]"/>
 <remove xpath="//recipe[starts-with(@name,'gunMG') and not (contains(@name,'T0')) and not (contains(@name,'T1'))]"/>
 <remove xpath="//recipe[starts-with(@name,'gunExplosives')]"/>
 
+<!-- Remove melee parts -->
 <remove xpath="//recipe[starts-with(@name,'meleeWpnBlade') and not (contains(@name,'T0')) and not (contains(@name,'T1'))]"/>
 <remove xpath="//recipe[starts-with(@name,'meleeWpnClub') and not (contains(@name,'T0')) and not (contains(@name,'T1'))]"/>
 <remove xpath="//recipe[starts-with(@name,'meleeWpnSledge') and not (contains(@name,'T0')) and not (contains(@name,'T1'))]"/>
@@ -17,6 +19,9 @@
 
 <remove xpath="//recipe[starts-with(@name,'meleeToolAxe') and not (contains(@name,'T0')) and not (contains(@name,'T1')) and not (contains(@name,'T2'))]"/>
 <remove xpath="//recipe[starts-with(@name,'meleeToolPick') and not (contains(@name,'T0')) and not (contains(@name,'T1')) and not (contains(@name,'T2'))]"/>
+
+<!-- Remove backpacks -->
+<remove xpath="//recipe[starts-with(@name,'backpack')]"/>
 
 <!-- REMOVE LEGENDARY PARTS -->
 <remove xpath="//ingredient[@name='resourceLegendaryParts']"/>

@@ -37,13 +37,16 @@
 <!-- CHANGE AIRDROP LOOT TO DISTRICT ZERO CUSTOM LOOT -->
 <set xpath="//entity_class[@name='sc_General']/property[@name='LootList']/@value">airDropDZ</set>
 
-<!-- ADD A BLUE GLOW TO ZOMBIES -->
+<!-- ADD A BLUE GLOW TO ZOMBIES
+	Demolition zombie is excluded since it does not have the shader to support tinting, Soldier is excluded because the demo extends from it -->
 <append xpath="//entity_class[starts-with(@name,'zombie') 
 				and not(contains(@name,'Template')) 
 				and not(contains(@name,'Radiated')) 
 				and not(contains(@name,'Infernal')) 
-				and not(contains(@name,'Charged'))]">
-	<property name="MatColor" value="charged"/><!-- this makes them blue -->
+				and not(contains(@name,'Charged'))
+				and not(contains(@name,'Soldier'))
+				and not(contains(@name,'Demolition'))]">
+	<property name="MatColor" value="charged"/> <!-- this makes them blue -->
 </append>
 
 <!-- ADD EXTRA HP TO ZOMBIES BASED ON DIFFICULTIES -->
