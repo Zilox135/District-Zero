@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Scapegoat>
+<append xpath="/gameevents">
+	<!-- Androids -->
+		<!--Android Prime-->
+	<action_sequence name="spawn_AndroidPrime" template="spawn_single">
+		<variable name="zombiename" value="robotAndroidPrime"/>
+		<variable name="spawncount" value="1"/>
+	</action_sequence>
+		<!-- Android Bolt -->
+	<action_sequence name="spawn_AndroidBolt" template="spawn_single">
+		<variable name="zombiename" value="robotAndroidBolt"/>
+		<variable name="spawncount" value="1"/>
+	</action_sequence>
+		<!-- Android Andromeda-->
+	<action_sequence name="spawn_AndroidAndromeda" template="spawn_single">
+		<variable name="zombiename" value="robotAndroidAndromeda"/>
+		<variable name="spawncount" value="1"/>
+	</action_sequence>
+		<!-- Android Rex -->
+	<action_sequence name="spawn_AndroidRex" template="spawn_single">
+		<variable name="zombiename" value="robotAndroidRex"/>
+		<variable name="spawncount" value="1"/>
+	</action_sequence>
+		<!-- Android Chronos -->
+	<action_sequence name="spawn_AndroidChronos" template="spawn_single">
+		<variable name="zombiename" value="robotAndroidChronos"/>
+		<variable name="spawncount" value="1"/>
+	</action_sequence>
+		<!-- Android Axl -->
+	<action_sequence name="spawn_AndroidAxl" template="spawn_single">
+		<variable name="zombiename" value="robotAndroidAxl"/>
+		<variable name="spawncount" value="1"/>
+	</action_sequence>
+		<!-- Android Eva -->
+	<action_sequence name="spawn_AndroidEva" template="spawn_single">
+		<variable name="zombiename" value="robotAndroidEva"/>
+		<variable name="spawncount" value="1"/>
+	</action_sequence>
+		<!-- Android Clank -->
+	<action_sequence name="spawn_AndroidClank" template="spawn_single">
+		<variable name="zombiename" value="robotAndroidClank"/>
+		<variable name="spawncount" value="1"/>
+	</action_sequence>
+		<!-- Android Ralph -->
+	<action_sequence name="spawn_AndroidRalph" template="spawn_single">
+		<variable name="zombiename" value="robotAndroidRalph"/>
+		<variable name="spawncount" value="1"/>
+	</action_sequence>
+		<!-- Android Orion -->
+	<action_sequence name="spawn_AndroidOrion" template="spawn_single">
+		<variable name="zombiename" value="robotAndroidOrion"/>
+		<variable name="spawncount" value="1"/>
+	</action_sequence>
+<!-- Cyborgs -->
+		<!-- Cyborg Nova -->
+	<action_sequence name="spawn_CyborgNova" template="spawn_single">
+		<variable name="zombiename" value="robotCyborgNova"/>
+		<variable name="spawncount" value="1"/>
+	</action_sequence>
+		<!-- Cyborg Spark -->
+	<action_sequence name="spawn_CyborgSpark" template="spawn_single">
+		<variable name="zombiename" value="robotCyborgSpark"/>
+		<variable name="spawncount" value="1"/>
+	</action_sequence>
+		<!-- Cyborg Titan -->
+	<action_sequence name="spawn_CyborgTitan" template="spawn_single">
+		<variable name="zombiename" value="robotCyborgTitan"/>
+		<variable name="spawncount" value="1"/>
+	</action_sequence>
+<!-- Drones -->
+		<!-- Nano Drone -->
+	<action_sequence name="spawn_NanoDrone" template="spawn_single">
+		<variable name="zombiename" value="robotDroneNano"/>
+		<variable name="spawncount" value="1"/>
+	</action_sequence>
+		<!-- Police Nano Drone -->
+	<action_sequence name="spawn_PoliceNanoDrone" template="spawn_single">
+		<variable name="zombiename" value="robotDronePoliceNano"/>
+		<variable name="spawncount" value="1"/>
+	</action_sequence>
+		<!-- Racing Drone -->
+	<action_sequence name="spawn_RacingDrone" template="spawn_single">
+		<variable name="zombiename" value="robotDroneRacing"/>
+		<variable name="spawncount" value="1"/>
+	</action_sequence>
+		<!-- Police Drone -->
+	<action_sequence name="spawn_PoliceDrone" template="spawn_single">
+		<variable name="zombiename" value="robotDronePolice"/>
+		<variable name="spawncount" value="1"/>
+	</action_sequence>
+		<!-- Security Drone -->
+	<action_sequence name="spawn_SecurityDrone" template="spawn_single">
+		<variable name="zombiename" value="robotDroneSecurity"/>
+		<variable name="spawncount" value="1"/>
+	</action_sequence>
+		<!-- Mothership Drone -->
+	<action_sequence name="spawn_MothershipDrone" template="spawn_single">
+		<variable name="zombiename" value="robotDroneMothership"/>
+		<variable name="spawncount" value="1"/>
+	</action_sequence>
+<!-- Robot Animals -->
+		<!-- Robot Dog -->
+	<action_sequence name="spawn_RobotDog" template="spawn_single">
+		<variable name="zombiename" value="robotDog"/>
+		<variable name="spawncount" value="1"/>
+	</action_sequence>
+		<!-- Combat Dog -->
+	<action_sequence name="spawn_CombatDog" template="spawn_single">
+		<variable name="zombiename" value="robotCombatDog"/>
+		<variable name="spawncount" value="1"/>
+	</action_sequence>
+		<!-- Advanced Combat Dog -->
+	<action_sequence name="spawn_AdvancedCombatDog" template="spawn_single">
+		<variable name="zombiename" value="robotAdvancedCombatDog"/>
+		<variable name="spawncount" value="1"/>
+	</action_sequence>
+		<!-- Spider Bot -->
+	<action_sequence name="spawn_SpiderBot" template="spawn_single">
+		<variable name="zombiename" value="robotSpiderBot"/>
+		<variable name="spawncount" value="1"/>
+	</action_sequence>
+		<!-- Spider Bot Nano -->
+	<action_sequence name="spawn_SpiderBotNano" template="spawn_single">
+		<variable name="zombiename" value="robotSpiderBotNano"/>
+		<variable name="spawncount" value="1"/>
+	</action_sequence>
+<!-- Droids -->
+		<!-- Droid Soldier -->
+	<action_sequence name="spawn_DroidSoldier" template="spawn_single">
+		<variable name="zombiename" value="robotDroidSoldier"/>
+		<variable name="spawncount" value="1"/>
+	</action_sequence>
+		<!-- Combat Droid -->
+	<action_sequence name="spawn_CombatDroid" template="spawn_single">
+		<variable name="zombiename" value="robotDroidCombat"/>
+		<variable name="spawncount" value="1"/>
+	</action_sequence>
+		<!-- Droid Bomber -->
+	<action_sequence name="spawn_DroidBomber" template="spawn_single">
+		<variable name="zombiename" value="robotDroidBomber"/>
+		<variable name="spawncount" value="1"/>
+	</action_sequence>
+<!-- Mechs -->
+		<!-- Mech Light Biped -->
+	<action_sequence name="spawn_MechLightBiped" template="spawn_single">
+		<variable name="zombiename" value="robotMechLightBiped"/>
+		<variable name="spawncount" value="1"/>
+	</action_sequence>
+		<!-- Mech Mining -->
+	<action_sequence name="spawn_MechMining" template="spawn_single">
+		<variable name="zombiename" value="robotMechMining"/>
+		<variable name="spawncount" value="1"/>
+	</action_sequence>
+		<!-- Mech Heavy Biped -->
+	<action_sequence name="spawn_MechHeavyBiped" template="spawn_single">
+		<variable name="zombiename" value="robotMechHeavyBiped"/>
+		<variable name="spawncount" value="1"/>
+	</action_sequence>
+		<!-- Mech Qudruped -->
+	<action_sequence name="spawn_MechQuadruped"	template="spawn_single">
+		<variable name="zombiename" value="robotMechQuadruped"/>
+		<variable name="spawncount" value="1"/>
+	</action_sequence>
+<!-- Asylum's Addon Bots -->
+		<!-- Omega Prime -->
+	<action_sequence name="spawn_OmegaPrime" template="spawn_single">
+		<variable name="zombiename" value="robotDZOmegaprime"/>
+		<variable name="spawncount" value="1"/>
+	</action_sequence>
+		<!-- Alpha Centaurus -->
+	<action_sequence name="spawn_AlphaCentaurus" template="spawn_single">
+		<variable name="zombiename" value="robotDZAlphacentaurus"/>
+		<variable name="spawncount" value="1"/>
+	</action_sequence>
+		<!-- Beta Primus -->
+	<action_sequence name="spawn_BetaPrimus" template="spawn_single">
+		<variable name="zombiename" value="robotDZBetaprimus"/>
+		<variable name="spawncount" value="1"/>
+	</action_sequence>
+		<!-- JAX -->
+	<action_sequence name="spawn_JAX" template="spawn_single">
+		<variable name="zombiename" value="robotDZJAX"/>
+		<variable name="spawncount" value="1"/>
+	</action_sequence>
+		<!-- Unit 7 -->
+	<action_sequence name="spawn_Unit7" template="spawn_single">
+		<variable name="zombiename" value="robotDZUnit7"/>
+		<variable name="spawncount" value="1"/>
+	</action_sequence>
+</append>
+</Scapegoat>

@@ -1,0 +1,488 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Scapegoat>
+ <!--Removes Animals from Twitch Spawns-->
+	<remove xpath="/twitch/action[@name='twitch_zombiebear']"/>
+	<remove xpath="/twitch/action[@name='twitch_bear']"/>
+	<remove xpath="/twitch/action[@name='twitch_vulture']"/>
+	<remove xpath="/twitch/action[@name='twitch_radvulture']"/>
+	<remove xpath="/twitch/action[@name='twitch_groupVultures']"/>
+	<remove xpath="/twitch/action[@name='twitch_coyote']"/>
+	<remove xpath="/twitch/action[@name='twitch_dog']"/>
+	<remove xpath="/twitch/action[@name='twitch_wolf']"/>
+	<remove xpath="/twitch/action[@name='twitch_lion']"/>
+	<remove xpath="/twitch/action[@name='twitch_direwolf']"/>
+	<remove xpath="/twitch/action[@name='twitch_snake']"/>
+	<remove xpath="/twitch/action[@name='twitch_groupSnakes']"/>
+	<remove xpath="/twitch/action[@name='twitch_groupDogs']"/>
+	<remove xpath="/twitch/action[@name='twitch_groupCoyotes']"/>
+	<remove xpath="/twitch/action[@name='twitch_groupChickens']"/>
+	<remove xpath="/twitch/action[@name='twitch_groupBoars']"/>
+	<remove xpath="/twitch/action[@name='twitch_boar']"/>
+	<remove xpath="/twitch/action[@name='twitch_groupWolves']"/>
+	<remove xpath="/twitch/action[@name='twitch_groupLions']"/>
+	<remove xpath="/twitch/action[@name='twitch_groupBears']"/>
+	<remove xpath="/twitch/action[@name='twitch_groupGrace']"/>
+	<remove xpath="/twitch/action[@name='twitch_Grace']"/>
+	<remove xpath="/twitch/action[@name='twitch_hordeChickens']"/>
+	<remove xpath="/twitch/action[@name='twitch_hordeBoars']"/>
+	<remove xpath="/twitch/action[@name='twitch_hordeWolves']"/>
+	<remove xpath="/twitch/action[@name='twitch_hordeBears']"/>
+	<remove xpath="/twitch/action[@name='twitch_triosnake']"/>
+	<remove xpath="/twitch/action[@name='twitch_triocoyotes']"/>
+	<remove xpath="/twitch/action[@name='twitch_trioboars']"/>
+	<remove xpath="/twitch/action[@name='twitch_triochickens']"/>
+	<remove xpath="/twitch/action[@name='twitch_triodogs']"/>
+	<remove xpath="/twitch/action[@name='twitch_triowolves']"/>
+	<remove xpath="/twitch/action[@name='twitch_triomountainlions']"/>
+	<remove xpath="/twitch/action[@name='twitch_triodirewolves']"/>
+	<remove xpath="/twitch/action[@name='twitch_triovulture']"/>
+<append xpath="/twitch">
+<!--Androids-->
+	<!--Android Prime-->
+	<action name="twitch_AndroidPrime" extends="twitch_normalZombie">
+		<property name="command" value="#spawn_AndroidPrime"/>
+		<property name="command_key" value="TwitchAction_SpawnAndroidPrimeCommand"/>
+		<property name="title_key" value="TwitchAction_SpawnAndroidPrime"/>
+		<property name="description_key" value="TwitchAction_SpawnAndroidPrimeDesc"/>
+		<property name="start_gamestage" value="0"/>
+		<property name="event_name" value="spawn_AndroidPrime"/>
+		<property name="default_cost" value="25"/>
+		<property name="cooldown" value="30"/>
+		<property name="enabled" value="true"/>
+	</action>
+	<!--Android Bolt-->
+	<action name="twitch_AndroidBolt" extends="twitch_normalZombie">
+		<property name="command" value="#spawn_AndroidBolt"/>
+		<property name="command_key" value="TwitchAction_SpawnAndroidBoldCommand"/>
+		<property name="title_key" value="TwitchAction_SpawnAndroidBolt"/>
+		<property name="description_key" value="TwitchAction_SpawnAndroidBolt"/>
+		<property name="start_gamestage" value="0"/>
+		<property name="event_name" value="spawn_AndroidBolt"/>
+		<property name="default_cost" value="25"/>
+		<property name="cooldown" value="30"/>
+		<property name="enabled" value="true"/>
+	</action>
+	<!--Android Andromeda-->
+	<action name="twitch_AndroidAndromeda" extends="twitch_normalZombie">
+		<property name="command" value="#spawn_AndroidAndromeda"/>
+		<property name="command_key" value="TwitchAction_SpawnAndroidAndromedaCommand"/>
+		<property name="title_key" value="TwitchAction_SpawnAndroidAndromeda"/>
+		<property name="description_key" value="TwitchAction_SpawnAndroidAndromedaDesc"/>
+		<property name="start_gamestage" value="0"/>
+		<property name="event_name" value="spawn_AndroidAndromeda"/>
+		<property name="default_cost" value="25"/>
+		<property name="cooldown" value="30"/>
+		<property name="enabled" value="true"/>
+	</action>
+	<!--Android Rex-->	
+	<action name="twitch_AndroidRex" extends="twitch_normalZombie">
+		<property name="command" value="#spawn_AndroidRex"/>
+		<property name="command_key" value="TwitchAction_SpawnAndroidRexCommand"/>
+		<property name="title_key" value="TwitchAction_SpawnAndroidRex"/>
+		<property name="description_key" value="TwitchAction_SpawnAndroidRexDesc"/>
+		<property name="start_gamestage" value="0"/>
+		<property name="event_name" value="spawn_AndroidRex"/>
+		<property name="default_cost" value="25"/>
+		<property name="cooldown" value="30"/>
+		<property name="enabled" value="true"/>
+	</action>
+	<!--Android Chronos-->	
+	<action name="twitch_AndroidChronos" extends="twitch_normalZombie">
+		<property name="command" value="#spawn_AndroidChronos"/>
+		<property name="command_key" value="TwitchAction_SpawnAndroidChronosCommand"/>
+		<property name="title_key" value="TwitchAction_SpawnAndroidChronos"/>
+		<property name="description_key" value="TwitchAction_SpawnAndroidChronosDesc"/>
+		<property name="start_gamestage" value="0"/>
+		<property name="event_name" value="spawn_AndroidChronos"/>
+		<property name="default_cost" value="25"/>
+		<property name="cooldown" value="30"/>
+		<property name="enabled" value="true"/>
+	</action>
+	<!--Android Axl-->
+	<action name="twitch_AndroidAxl" extends="twitch_normalZombie">
+		<property name="command" value="#spawn_AndroidAxl"/>
+		<property name="command_key" value="TwitchAction_SpawnAndroidAxlCommand"/>
+		<property name="title_key" value="TwitchAction_SpawnAndroidAxl"/>
+		<property name="description_key" value="TwitchAction_SpawnAndroidAxlDesc"/>
+		<property name="start_gamestage" value="0"/>
+		<property name="event_name" value="spawn_AndroidAxl"/>
+		<property name="default_cost" value="25"/>
+		<property name="cooldown" value="30"/>
+		<property name="enabled" value="true"/>
+	</action>
+	<!--Android Eva-->
+	<action name="twitch_AndroidEva" extends="twitch_normalZombie">
+		<property name="command" value="#spawn_AndroidEva"/>
+		<property name="command_key" value="TwitchAction_SpawnAndroidEvaCommand"/>
+		<property name="title_key" value="TwitchAction_SpawnAndroidEva"/>
+		<property name="description_key" value="TwitchAction_SpawnAndroidEvaDesc"/>
+		<property name="start_gamestage" value="0"/>
+		<property name="event_name" value="spawn_AndroidEva"/>
+		<property name="default_cost" value="25"/>
+		<property name="cooldown" value="30"/>
+		<property name="enabled" value="true"/>
+	</action>
+	<!--Android Clank -->
+	<action name="twitch_AndroidClank" extends="twitch_normalZombie">
+		<property name="command" value="#spawn_AndroidClank"/>
+		<property name="command_key" value="TwitchAction_SpawnAndroidClankCommand"/>
+		<property name="title_key" value="TwitchAction_SpawnAndroidClank"/>
+		<property name="description_key" value="TwitchAction_SpawnAndroidClankDesc"/>
+		<property name="start_gamestage" value="0"/>
+		<property name="event_name" value="spawn_AndroidClank"/>
+		<property name="default_cost" value="25"/>
+		<property name="cooldown" value="30"/>
+		<property name="enabled" value="true"/>
+	</action>
+	<!--Android Ralph-->
+	<action name="twitch_AndroidRalph" extends="twitch_normalZombie">
+		<property name="command" value="#spawn_AndroidRalph"/>
+		<property name="command_key" value="TwitchAction_SpawnAndroidRalphCommand"/>
+		<property name="title_key" value="TwitchAction_SpawnAndroidRalph"/>
+		<property name="description_key" value="TwitchAction_SpawnAndroidRalphDesc"/>
+		<property name="start_gamestage" value="0"/>
+		<property name="event_name" value="spawn_AndroidRalph"/>
+		<property name="default_cost" value="30"/>
+		<property name="cooldown" value="30"/>
+		<property name="enabled" value="true"/>
+	</action>
+	<!--Android Orion-->
+	<action name="twitch_AndroidOrion" extends="twitch_normalZombie">
+		<property name="command" value="#spawn_AndroidOrion"/>
+		<property name="command_key" value="TwitchAction_SpawnAndroidOrionCommand"/>
+		<property name="title_key" value="TwitchAction_SpawnAndroidOrion"/>
+		<property name="description_key" value="TwitchAction_SpawnAndroidOrionDesc"/>
+		<property name="start_gamestage" value="0"/>
+		<property name="event_name" value="spawn_AndroidOrion"/>
+		<property name="default_cost" value="25"/>
+		<property name="cooldown" value="30"/>
+		<property name="enabled" value="true"/>
+	</action>
+<!--Cyborgs-->
+	<!--Cyborg Nova-->
+	<action name="twitch_CyborgNova" extends="twitch_normalZombie">
+		<property name="command" value="#spawn_CyborgNova"/>
+		<property name="command_key" value="TwitchAction_SpawnCyborgNovaCommand"/>
+		<property name="title_key" value="TwitchAction_SpawnCyborgNova"/>
+		<property name="description_key" value="TwitchAction_SpawnCyborgNovaDesc"/>
+		<property name="start_gamestage" value="0"/>
+		<property name="event_name" value="spawn_CyborgNova"/>
+		<property name="default_cost" value="50"/>
+		<property name="cooldown" value="30"/>
+		<property name="enabled" value="true"/>
+	</action>
+	<!--Cyborg Spark-->
+	<action name="twitch_CyborgSpark" extends="twitch_normalZombie">
+		<property name="command" value="#spawn_CyborgSpark"/>
+		<property name="command_key" value="TwitchAction_SpawnCyborgSparkCommand"/>
+		<property name="title_key" value="TwitchAction_SpawnCyborgSpark"/>
+		<property name="description_key" value="TwitchAction_SpawnCyborgSparkDesc"/>
+		<property name="start_gamestage" value="0"/>
+		<property name="event_name" value="spawn_CyborgSpark"/>
+		<property name="default_cost" value="50"/>
+		<property name="cooldown" value="30"/>
+		<property name="enabled" value="true"/>
+	</action>
+	<!--Cyborg Titan-->
+	<action name="twitch_CyborgTitan" extends="twitch_normalZombie">
+		<property name="command" value="#spawn_CyborgTitan"/>
+		<property name="command_key" value="TwitchAction_SpawnCyborgTitanCommand"/>
+		<property name="title_key" value="TwitchAction_SpawnCyborgTitan"/>
+		<property name="description_key" value="TwitchAction_SpawnCyborgTitanDesc"/>
+		<property name="start_gamestage" value="5"/>
+		<property name="event_name" value="spawn_CyborgTitan"/>
+		<property name="default_cost" value="50"/>
+		<property name="cooldown" value="30"/>
+		<property name="enabled" value="true"/>
+	</action>
+<!-- Drones -->
+	<!-- Nano Drone-->
+	<action name="twitch_NanoDrone" extends="twitch_normalZombie">
+		<property name="command" value="#spawn_NanoDrone"/>
+		<property name="command_key" value="TwitchAction_SpawnNanoDroneCommand"/>
+		<property name="title_key" value="TwitchAction_SpawnNanoDrone"/>
+		<property name="description_key" value="TwitchAction_SpawnNanoDroneDesc"/>
+		<property name="start_gamestage" value="10"/>
+		<property name="event_name" value="spawn_NanoDrone"/>
+		<property name="default_cost" value="100"/>
+		<property name="cooldown" value="60"/>
+		<property name="enabled" value="true"/>
+	</action>
+	<!--Police Nano Drone-->
+	<action name="twitch_PoliceNanoDrone" extends="twitch_normalZombie">
+		<property name="command" value="#spawn_PoliceNanoDrone"/>
+		<property name="command_key" value="TwitchAction_SpawnPoliceNanoDroneCommand"/>
+		<property name="title_key" value="TwitchAction_SpawnPoliceNanoDrone"/>
+		<property name="description_key" value="TwitchAction_SpawnPoliceNanoDroneDesc"/>
+		<property name="start_gamestage" value="10"/>
+		<property name="event_name" value="spawn_PoliceNanoDrone"/>
+		<property name="default_cost" value="100"/>
+		<property name="cooldown" value="60"/>
+		<property name="enabled" value="true"/>
+	</action>
+	<!-- Racing Drone-->
+	<action name="twitch_RacingDrone" extends="twitch_normalZombie">
+		<property name="command" value="#spawn_RacingDrone"/>
+		<property name="command_key" value="TwitchAction_SpawnRacingDroneCommand"/>
+		<property name="title_key" value="TwitchAction_SpawnRacingDrone"/>
+		<property name="description_key" value="TwitchAction_SpawnRacingDroneDesc"/>
+		<property name="start_gamestage" value="10"/>
+		<property name="event_name" value="spawn_RacingDrone"/>
+		<property name="default_cost" value="100"/>
+		<property name="cooldown" value="60"/>
+		<property name="enabled" value="true"/>
+	</action>
+	<!-- Police Drone-->
+	<action name="twitch_PoliceDrone" extends="twitch_normalZombie">
+		<property name="command" value="#spawn_PoliceDrone"/>
+		<property name="command_key" value="TwitchAction_SpawnPoliceDroneCommand"/>
+		<property name="title_key" value="TwitchAction_SpawnPoliceDrone"/>
+		<property name="description_key" value="TwitchAction_SpawnPoliceDroneDesc"/>
+		<property name="start_gamestage" value="10"/>
+		<property name="event_name" value="spawn_PoliceDrone"/>
+		<property name="default_cost" value="100"/>
+		<property name="cooldown" value="60"/>
+		<property name="enabled" value="true"/>
+	</action>
+	<!-- Security Drone-->
+	<action name="twitch_SecurityDrone" extends="twitch_normalZombie">
+		<property name="command" value="#spawn_SecurityDrone"/>
+		<property name="command_key" value="TwitchAction_SpawnSecurityDroneCommand"/>
+		<property name="title_key" value="TwitchAction_SpawnSecurityDrone"/>
+		<property name="description_key" value="TwitchAction_SpawnSecurityDroneDesc"/>
+		<property name="start_gamestage" value="10"/>
+		<property name="event_name" value="spawn_SecurityDrone"/>
+		<property name="default_cost" value="100"/>
+		<property name="cooldown" value="60"/>
+		<property name="enabled" value="true"/>
+	</action>
+	<!-- Mothership drone -->
+	<action name="twitch_MothershipDrone" extends="twitch_normalZombie">
+		<property name="command" value="#spawn_MothershipDrone"/>
+		<property name="command_key" value="TwitchAction_SpawnMothershipDroneCommand"/>
+		<property name="title_key" value="TwitchAction_SpawnMothershipDrone"/>
+		<property name="description_key" value="TwitchAction_SpawnMothershipDroneDesc"/>
+		<property name="start_gamestage" value="10"/>
+		<property name="event_name" value="spawn_MothershipDrone"/>
+		<property name="default_cost" value="100"/>
+		<property name="cooldown" value="60"/>
+		<property name="enabled" value="true"/>
+	</action>
+<!--Robot Animals-->
+	<!--Robot Dog-->
+	<action name="twitch_RoboDog" extends="twitch_normalZombie">
+		<property name="command" value="#spawn_RobotDog"/>
+		<property name="command_key" value="TwitchAction_SpawnRobotDogCommand"/>
+		<property name="title_key" value="TwitchAction_SpawnRobotDog"/>
+		<property name="description_key" value="TwitchAction_SpawnRobotDogDesc"/>
+		<property name="start_gamestage" value="25"/>
+		<property name="event_name" value="spawn_RobotDog"/>
+		<property name="default_cost" value="200"/>
+		<property name="cooldown" value="120"/>
+		<property name="enabled" value="true"/>
+	</action>
+	<!--Combat Dog-->
+	<action name="twitch_CombatDog" extends="twitch_normalZombie">
+		<property name="command" value="#spawn_CombatDog"/>
+		<property name="command_key" value="TwitchAction_SpawnCombatDogCommand"/>
+		<property name="title_key" value="TwitchAction_SpawnCombatDog"/>
+		<property name="description_key" value="TwitchAction_SpawnCombatDogDesc"/>
+		<property name="start_gamestage" value="30"/>
+		<property name="event_name" value="spawn_CombatDog"/>
+		<property name="default_cost" value="500"/>
+		<property name="cooldown" value="300"/>
+		<property name="enabled" value="true"/>
+	</action>
+	<!--Advanced Combat Dog-->
+	<action name="twitch_AdvancedCombatDog" extends="twitch_normalZombie">
+		<property name="command" value="#spawn_AdvancedCombatDog"/>
+		<property name="command_key" value="TwitchAction_SpawnAdvancedCombatDogCommand"/>
+		<property name="title_key" value="TwitchAction_SpawnAdvancedCombatDog"/>
+		<property name="description_key" value="TwitchAction_SpawnAdvancedCombatDogDesc"/>
+		<property name="start_gamestage" value="100"/>
+		<property name="event_name" value="spawn_AdvancedCombatDog"/>
+		<property name="point_type" value="Bits"/>
+		<property name="default_cost" value="200"/>
+		<property name="is_positive" value="false"/>
+		<property name="cooldown" value="300"/>
+		<property name="enabled" value="true"/>
+	</action>
+	<!--Spider Bot-->
+	<action name="twitch_SpiderBot" extends="twitch_normalZombie">
+		<property name="command" value="#spawn_SpiderBot"/>
+		<property name="command_key" value="TwitchAction_SpawnSpiderBotCommand"/>
+		<property name="title_key" value="TwitchAction_SpawnSpiderBot"/>
+		<property name="description_key" value="TwitchAction_SpawnSpiderBotDesc"/>
+		<property name="start_gamestage" value="20"/>
+		<property name="event_name" value="spawn_SpiderBot"/>
+		<property name="default_cost" value="150"/>
+		<property name="cooldown" value="120"/>
+		<property name="enabled" value="true"/>
+	</action>
+	<!--Spider Bot Nano-->
+	<action name="twitch_SpiderBotNano" extends="twitch_normalZombie">
+		<property name="command" value="#spawn_SpiderBotNano"/>
+		<property name="command_key" value="TwitchAction_SpawnSpiderBotNanoCommand"/>
+		<property name="title_key" value="TwitchAction_SpawnSpiderBotNano"/>
+		<property name="description_key" value="TwitchAction_SpawnSpiderBotNanoDesc"/>
+		<property name="start_gamestage" value="0"/>
+		<property name="event_name" value="spawn_SpiderBotNano"/>
+		<property name="default_cost" value="100"/>
+		<property name="cooldown" value="60"/>
+		<property name="enabled" value="true"/>
+	</action>
+<!--Droids-->
+	<!--Droid Soldier-->
+	<action name="twitch_DroidSoldier" extends="twitch_normalZombie">
+		<property name="command" value="#spawn_DroidSoldier"/>
+		<property name="command_key" value="TwitchAction_SpawnDroidSoldierCommand"/>
+		<property name="title_key" value="TwitchAction_SpawnDroidSoldier"/>
+		<property name="description_key" value="TwitchAction_SpawnDroidSoldierDesc"/>
+		<property name="start_gamestage" value="100"/>
+		<property name="point_type" value="Bits"/>
+		<property name="default_cost" value="200"/>
+		<property name="event_name" value="spawn_DroidSoldier"/>
+		<property name="cooldown" value="120"/>
+		<property name="enabled" value="true"/>
+	</action>
+	<!--Combat Droid-->
+	<action name="twitch_CombatDroid" extends="twitch_normalZombie">
+		<property name="command" value="#spawn_CombatDroid"/>
+		<property name="command_key" value="TwitchAction_SpawnCombatDroidCommand"/>
+		<property name="title_key" value="TwitchAction_SpawnCombatDroid"/>
+		<property name="description_key" value="TwitchAction_SpawnCombatDroidDesc"/>
+		<property name="start_gamestage" value="75"/>
+		<property name="point_type" value="Bits"/>
+		<property name="default_cost" value="300"/>
+		<property name="event_name" value="spawn_CombatDroid"/>
+		<property name="cooldown" value="180"/>
+		<property name="enabled" value="true"/>
+	</action>
+	<!--Droid Bomber-->
+	<action name="twitch_DroidBomber" extends="twitch_normalZombie">
+		<property name="command" value="#spawn_DroidBomber"/>
+		<property name="command_key" value="TwitchAction_SpawnDroidBomberCommand"/>
+		<property name="title_key" value="TwitchAction_SpawnDroidBomber"/>
+		<property name="description_key" value="TwitchAction_SpawnDroidBomberDesc"/>
+		<property name="start_gamestage" value="5"/>
+		<property name="event_name" value="spawn_DroidBomber"/>
+		<property name="default_cost" value="1000"/>
+		<property name="cooldown" value="120"/>
+		<property name="enabled" value="true"/>
+	</action>
+<!--Mechs-->
+	<!--Mech Light Biped-->
+	<action name="twitch_MechLightBiped" extends="twitch_normalZombie">
+		<property name="command" value="#spawn_MechLightBiped"/>
+		<property name="command_key" value="TwitchAction_SpawnMechLightBipedCommand"/>
+		<property name="title_key" value="TwitchAction_SpawnMechLightBiped"/>
+		<property name="description_key" value="TwitchAction_SpawnMechLightBipedDesc"/>
+		<property name="start_gamestage" value="150"/>
+		<property name="point_type" value="Bits"/>
+		<property name="default_cost" value="250"/>
+		<property name="event_name" value="spawn_MechLightBiped"/>
+		<property name="cooldown" value="300"/>
+		<property name="enabled" value="true"/>
+	</action>
+	<!--Mech Mining-->
+	<action name="twitch_MechMining" extends="twitch_normalZombie">
+		<property name="command" value="#spawn_MechMining"/>
+		<property name="command_key" value="TwitchAction_SpawnMechMiningCommand"/>
+		<property name="title_key" value="TwitchAction_SpawnMechMining"/>
+		<property name="description_key" value="TwitchAction_SpawnMechMiningDesc"/>
+		<property name="start_gamestage" value="150"/>
+		<property name="point_type" value="Bits"/>
+		<property name="default_cost" value="200"/>
+		<property name="event_name" value="spawn_MechMining"/>
+		<property name="cooldown" value="300"/>
+		<property name="enabled" value="true"/>
+	</action>
+	<!--Mech Heavy Biped-->
+	<action name="twitch_MechHeavyBiped" extends="twitch_normalZombie">
+		<property name="command" value="#spawn_MechHeavyBiped"/>
+		<property name="command_key" value="TwitchAction_SpawnMechHeavyBipedCommand"/>
+		<property name="title_key" value="TwitchAction_SpawnMechHeavyBiped"/>
+		<property name="description_key" value="TwitchAction_SpawnMechHeavyBipedDesc"/>
+		<property name="start_gamestage" value="200"/>
+		<property name="point_type" value="Bits"/>
+		<property name="default_cost" value="500"/>
+		<property name="event_name" value="spawn_MechHeavyBiped"/>
+		<property name="cooldown" value="600"/>
+		<property name="enabled" value="true"/>
+	</action>
+	<!--Mech Quadruped-->
+	<action name="twitch_MechQuadruped" extends="twitch_normalZombie">
+		<property name="command" value="#spawn_MechQuadruped"/>
+		<property name="command_key" value="TwitchAction_SpawnMechQuadrupedCommand"/>
+		<property name="title_key" value="TwitchAction_SpawnMechQuadruped"/>
+		<property name="description_key" value="TwitchAction_SpawnMechQuadrupedDesc"/>
+		<property name="start_gamestage" value="200"/>
+		<property name="point_type" value="Bits"/>
+		<property name="default_cost" value="1000"/>
+		<property name="event_name" value="spawn_MechQuadruped"/>
+		<property name="cooldown" value="600"/>
+		<property name="enabled" value="true"/>
+	</action>
+<!-- Asylum's Additional Bots -->
+	<!-- Omega Prime -->
+	<action name="twitch_OmegaPrime" extends="twitch_normalZombie">
+		<property name="command" value="#spawn_OmegaPrime"/>
+		<property name="command_key" value="TwitchAction_SpawnOmegaPrimeCommand"/>
+		<property name="title_key" value="TwitchAction_SpawnOmegaPrime"/>
+		<property name="description_key" value="TwitchAction_SpawnOmegaPrimeDesc"/>
+		<property name="start_gamestage" value="5"/>
+		<property name="event_name" value="spawn_OmegaPrime"/>
+		<property name="default_cost" value="100"/>
+		<property name="cooldown" value="60"/>
+		<property name="enabled" value="true"/>
+	</action>
+	<!-- Alpha Centaurus -->
+	<action name="twitch_AlphaCentaurus" extends="twitch_normalZombie">
+		<property name="command" value="#spawn_AlphaCentaurus"/>
+		<property name="command_key" value="TwitchAction_SpawnAlphaCentaurusCommand"/>
+		<property name="title_key" value="TwitchAction_SpawnAlphaCentaurus"/>
+		<property name="description_key" value="TwitchAction_SpawnAlphaCentaurusDesc"/>
+		<property name="start_gamestage" value="5"/>
+		<property name="event_name" value="spawn_AlphaCentaurus"/>
+		<property name="default_cost" value="100"/>
+		<property name="cooldown" value="60"/>
+		<property name="enabled" value="true"/>
+	</action>
+	<!-- Beta Primus -->
+	<action name="twitch_BetaPrimus" extends="twitch_normalZombie">
+		<property name="command" value="#spawn_BetaPrimus"/>
+		<property name="command_key" value="TwitchAction_SpawnBetaPrimusCommand"/>
+		<property name="title_key" value="TwitchAction_SpawnBetaPrimus"/>
+		<property name="description_key" value="TwitchAction_SpawnBetaPrimusDesc"/>
+		<property name="start_gamestage" value="5"/>
+		<property name="event_name" value="spawn_BetaPrimus"/>
+		<property name="default_cost" value="100"/>
+		<property name="cooldown" value="60"/>
+		<property name="enabled" value="true"/>
+	</action>
+	<!-- JAX -->
+	<action name="twitch_JAX" extends="twitch_normalZombie">
+		<property name="command" value="#spawn_JAX"/>
+		<property name="command_key" value="TwitchAction_SpawnJAXCommand"/>
+		<property name="title_key" value="TwitchAction_SpawnJAX"/>
+		<property name="description_key" value="TwitchAction_SpawnJAXDesc"/>
+		<property name="start_gamestage" value="5"/>
+		<property name="event_name" value="spawn_JAX"/>
+		<property name="default_cost" value="100"/>
+		<property name="cooldown" value="60"/>
+		<property name="enabled" value="true"/>
+	</action>
+	<!-- Unit 7 -->
+	<action name="twitch_Unit7" extends="twitch_normalZombie">
+		<property name="command" value="#spawn_Unit7"/>
+		<property name="command_key" value="TwitchAction_SpawnUnit7Command"/>
+		<property name="title_key" value="TwitchAction_SpawnUnit7"/>
+		<property name="description_key" value="TwitchAction_SpawnUnit7Desc"/>
+		<property name="start_gamestage" value="5"/>
+		<property name="event_name" value="spawn_Unit7"/>
+		<property name="default_cost" value="100"/>
+		<property name="cooldown" value="60"/>
+		<property name="enabled" value="true"/>
+	</action>
+</append>
+</Scapegoat>
